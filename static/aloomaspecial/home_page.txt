@@ -1,0 +1,47 @@
+    <br><br><br><br>
+    <div class="containeralooma" id="contact">
+        <section class="boxalooma">
+        <div class="row">
+            <div class="col-12">
+                <h2 class="template4 h2alooma" style="margin-left: 0px; font-size: larger; font-family: Verdana, Geneva, Tahoma, sans-serif;">Frequently Asked Questions</h2>
+                <h4 class="template4 palooma" style="font-size:medium;">How often does my grease trap actually need to be cleaned?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Most municipalities follow the "25% Rule," which requires the trap to be emptied once 1/4 of the tank's volume is filled with grease and solids. For a high-volume restaurant, this usually means service every 30 to 90 days.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Is there a difference between a grease trap and a grease interceptor?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Generally, a grease trap is a smaller unit (under 50-100 gallons) located inside the kitchen, often under the sink. A grease interceptor is a much larger tank, usually 500 to 1500 gallons, located underground outside the building. We service both types nationwide.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Do you provide the paperwork needed for health inspections?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Yes. For every grease trap service, we provide a detailed disposal manifest. This document proves where the waste was taken and that it was disposed of at a licensed facility, which is essential for your legal compliance.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Can you service my automatic grease trap or 'Big Dipper' unit?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Absolutely. Automatic units require specific maintenance for their mechanical components and internal strainers. Our technicians are trained to service various models, including the Big Dipper and other high-efficiency grease removal devices.</p>
+                <h4 class="template4 palooma" style="font-size:large;">Why does my kitchen still smell if the trap was just cleaned?
+                </h4>
+                <p style="font-family: Verdana, Geneva, Tahoma, sans-serif;">This often happens if the service provider only pumped the liquid and left the hardened grease on the walls, or if there is a faulty gasket on the lid. We perform a full scrape-down and inspection to ensure no odors remain.</p>
+                <div class="callalooma mx-auto"><a href="tel:801346-9061">Click Here To Call Us (801) 346-9061</a></div>
+            </div>
+        </div>
+        </section>
+    </div>
+
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">States In USA</h2>
+        <div class="row">
+            aloomaidallfotter
+        </div>
+        </section>
+    </div>
+
+    <br><br><br><br>
+    <div class="containeralooma" style="background-color: transparent; width: 100%;">
+        <section class="boxalooma" style="text-align: center;">
+        <h2 class="heading-with-line template4 h2alooma">Most popular cities we serve</h2>
+        <div class="row">
+            aloomaidallfottecity
+        </div>
+        </section>
+    </div>
